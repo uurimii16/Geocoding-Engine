@@ -1,0 +1,13 @@
+# ── 공통 (지오코딩 엔진 / CLI) ──
+pandas>=2.0.0
+openpyxl>=3.1.0
+anthropic>=0.40.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+
+# ── 데스크톱 GUI 테마 (없어도 기본 모양으로 동작) ──
+sv-ttk>=2.6.0
+
+# ── 웹앱 (streamlit run streamlit_app.py / Streamlit Cloud 배포) ──
+streamlit>=1.30.0
